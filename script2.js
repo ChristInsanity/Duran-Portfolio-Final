@@ -264,6 +264,32 @@ const projectSections = [
         links: []
       }
     ]
+  },
+  {
+    label: "4TH YEAR, 1ST SEMESTER",
+    title: "Fourth Year Projects",
+    projects: [
+      {
+        id: "fourth-year-project-1",
+        number: "01",
+        category: "Fourth Year Projects",
+        title: "Project Title Placeholder",
+        image: "./assets/forproject1",
+        description: "Project description placeholder.",
+        overview: "Project overview placeholder.",
+        features: [
+          "Key feature placeholder 1",
+          "Key feature placeholder 2",
+          "Key feature placeholder 3"
+        ],
+        technologies: [
+          "Technology Placeholder 1",
+          "Technology Placeholder 2",
+          "Technology Placeholder 3"
+        ],
+        links: []
+      }
+    ]
   }
 ];
 
