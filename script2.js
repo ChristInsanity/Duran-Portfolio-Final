@@ -117,7 +117,7 @@ const projectSections = [
         overview: "Suspense-themed multimedia production project developed for introductory computing and creative media activities.",
         features: ["Planned a creative multimedia concept", "Produced visual materials for the project presentation", "Practiced storytelling through digital media"],
         technologies: ["Video Production", "Canva", "IT111"],
-        links: [{ label: "Watch Video", url: "https://drive.google.com/drive/folders/1Rh3dyNtpz3bse1VNP77jhs_1emPEiLgj?fbclid=IwZXh0bgNhZW0CMTAAAR3g5PYeb0tTTMUEui13Y_G1o4yVZvSjGN_ka3P3wAYQHEUNS4i0yp-gLlw_aem_AfZQVCQEq1Gfc8GD_HwNMfNtfXhGg0C7BvL_BbrnZMy1e3SLbPFMHzgWnw3Q0Ulhcg4jI9LuwSmIHItU9ukuwNUR" }]
+        links: []
       },
       {
         id: "cp1-crud-system",
