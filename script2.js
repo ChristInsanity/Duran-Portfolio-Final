@@ -313,7 +313,7 @@ const projectSections = [
         number: "03",
         category: "Fourth Year Projects",
         title: "Sari-Sari — Offline-First Store Management & Local POS",
-        image: "",
+        image: "./assets/forproject3.jpg",
         description: "An offline-first mobile store management application for Filipino sari-sari stores featuring multi-store inventory tracking, barcode-assisted POS and restocking, receipt OCR, sales analytics, and local-network QR customer ordering.",
         overview: "Sari-Sari is an offline-first mobile store management application built with Flutter and designed for Filipino sari-sari stores. It runs entirely on-device using a local SQLite database via Drift, ensuring that inventory tracking, walk-in point-of-sale checkout, restocking, purchasing, and sales reporting all remain fully operational without an internet connection. The application supports multiple isolated local stores, on-device barcode registration and scanning, offline receipt-assisted restocking with PaddleOCR/ONNX Runtime, and an embedded local-network HTTP storefront that lets nearby customers browse products and submit orders from a mobile browser via QR codes while the owner manages fulfillment, stock reservations, and final cash payment directly inside the POS.",
         features: [
@@ -340,7 +340,7 @@ const projectSections = [
         number: "04",
         category: "Fourth Year Projects",
         title: "Sari-Sari Web Platform",
-        image: "",
+        image: "./assets/forproject4.jpg",
         description: "A full-stack product website, customer licensing portal, and administrative management platform for the Sari-Sari offline-first store management Android application.",
         overview: "Sari-Sari Web Platform is an independent, full-stack web application built to market, distribute, and manage the Sari-Sari store management Android app. It combines a public product website with a protected customer portal for purchasing licenses through manual GCash payment verification, downloading authorized APK releases, tracking license status, and submitting feedback or customization inquiries. It also includes a dedicated administrator dashboard for verifying payments, issuing licenses, managing APK releases, publishing announcements, and editing website content and media through Supabase.",
         features: [
