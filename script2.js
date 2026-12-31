@@ -273,19 +273,92 @@ const projectSections = [
         id: "fourth-year-project-1",
         number: "01",
         category: "Fourth Year Projects",
-        title: "Project Title Placeholder",
-        image: "./assets/forproject1",
-        description: "Project description placeholder.",
-        overview: "Project overview placeholder.",
+        title: "RegistrarDocs AI — Academic Document Request & Release Portal",
+        image: "./assets/forproject1.jpg",
+        description: "A full-stack web portal for Davao del Norte State College (DNSC) that streamlines academic document requests, request status tracking, staff verification, and multilingual AI-assisted guidance.",
+        overview: "RegistrarDocs AI is a role-based Academic Document Request and Release Management System piloted for Davao del Norte State College (DNSC). Built with Next.js App Router, TypeScript, and Supabase, it replaces manual paper slips with an online workflow covering requester registration with Student ID verification, document request submission and lifecycle tracking, staff review and preparation queues, administrative auditing and reporting, academic calendar reminders, and a grounded multilingual AI Registrar Assistant supporting English, Filipino, and Cebuano/Bisaya.",
         features: [
-          "Key feature placeholder 1",
-          "Key feature placeholder 2",
-          "Key feature placeholder 3"
+          "Role-Based Access Control & Account Verification: Supports requester, staff, and admin roles with server-side role-based access control, Supabase SSR sessions for authentication, validated Student ID image uploads in private storage, and administrative account approval and correction workflows.",
+          "End-to-End Document Request Lifecycle: Allows requesters to submit and track academic document requests (including Transcript of Records, Certificate of Enrollment, and Diploma), and provides staff with verification checklists, preparation queues, attachment uploads, and release instructions.",
+          "Grounded Multilingual AI Assistant: Supports registrar inquiries in English, Filipino, and Cebuano/Bisaya using the Google Gemini API, strictly grounded against an admin-managed DNSC Knowledge Base with source citations and fallback matching for relevant inquiries.",
+          "Admin Management, Reports & AI Feedback Analyzer: Supports staff onboarding emails with forced first-login password changes, administrative audit logs, monthly demand and trend reports with export functionality, and AI-powered feedback theme analysis.",
+          "Registrar Calendar & Notifications: Manages registrar schedules, announcements, and custom event reminders with in-app and email notifications using Resend."
         ],
         technologies: [
-          "Technology Placeholder 1",
-          "Technology Placeholder 2",
-          "Technology Placeholder 3"
+          "Next.js 16 (App Router)",
+          "React 19",
+          "TypeScript",
+          "Tailwind CSS v4",
+          "Supabase (PostgreSQL, Auth SSR, Storage, RLS)",
+          "Google Gemini API",
+          "Resend Email API",
+          "Role-Based Access Control (RBAC)"
+        ],
+        links: [{ label: "View Project", url: "https://registrar-docs-ai-project.vercel.app/" }]
+      },
+      {
+        id: "jurisguard-pre-deployment",
+        number: "02",
+        category: "Fourth Year Projects",
+        title: "JurisGuard — Pre-Deployment",
+        image: "./assets/jurisguard-pre-deployment.jpg",
+        description: "JurisGuard is an intelligent legal case management system designed to streamline the storage, organization, and retrieval of legal documents and case records. The system integrates Optical Character Recognition (OCR) and Natural Language Processing (NLP) technologies to automate document digitization, improve search accuracy, and enhance legal workflow efficiency for legal organizations and staff.",
+        overview: "Legal case management system with OCR and NLP integration.",
+        features: ["Extracts and digitizes information from legal documents using OCR technology for faster data entry and record management.", "Utilizes NLP-powered search and classification to improve document retrieval and case information accessibility.", "Centralizes legal case records, client information, and document management within a secure platform."],
+        technologies: ["OCR", "NLP", "PostgreSQL","Python","ReactJS","FastAPI"],
+        links: []
+      },
+      {
+        id: "fourth-year-project-3",
+        number: "03",
+        category: "Fourth Year Projects",
+        title: "Sari-Sari — Offline-First Store Management & Local POS",
+        image: "",
+        description: "An offline-first mobile store management application for Filipino sari-sari stores featuring multi-store inventory tracking, barcode-assisted POS and restocking, receipt OCR, sales analytics, and local-network QR customer ordering.",
+        overview: "Sari-Sari is an offline-first mobile store management application built with Flutter and designed for Filipino sari-sari stores. It runs entirely on-device using a local SQLite database via Drift, ensuring that inventory tracking, walk-in point-of-sale checkout, restocking, purchasing, and sales reporting all remain fully operational without an internet connection. The application supports multiple isolated local stores, on-device barcode registration and scanning, offline receipt-assisted restocking with PaddleOCR/ONNX Runtime, and an embedded local-network HTTP storefront that lets nearby customers browse products and submit orders from a mobile browser via QR codes while the owner manages fulfillment, stock reservations, and final cash payment directly inside the POS.",
+        features: [
+          "Multi-Store Management & Customization: Manage multiple independent stores with isolated data, customizable layouts, themes, and English, Filipino, and Bisaya language support.",
+          "Product & Inventory Tracking: Manage products, categories, photos, and stock levels with support for piece and kilogram measurements, inventory logs, and low-stock monitoring.",
+          "Offline Barcode Scanning: Register multiple barcodes per product and scan supported barcode formats directly on-device for faster product lookup and restocking.",
+          "Point of Sale & Sales Management: Process cash transactions, calculate totals and change, manage stock reservations, generate receipts, and review sales history.",
+          "Restocking & Receipt OCR: Create restock plans, scan receipts using on-device OCR, and perform barcode-assisted restocking with cost calculations and inventory updates.",
+          "Local QR Customer Ordering: Allow nearby customers to browse products and submit orders through a QR-accessed mobile storefront over local Wi-Fi or hotspot, with stock reservation and POS-based payment confirmation.",
+          "Sales Reports & Optional Cloud Integration: Review sales summaries, purchase records, and inventory offline, with optional Supabase authentication and store synchronization support."
+        ],
+        technologies: [
+          "Flutter",
+          "Dart",
+          "SQLite",
+          "PaddleOCR & ONNX Runtime",
+          "Kotlin",
+          "Supabase"
+        ],
+        links: []
+      },
+      {
+        id: "fourth-year-project-4",
+        number: "04",
+        category: "Fourth Year Projects",
+        title: "Sari-Sari Web Platform",
+        image: "",
+        description: "A full-stack product website, customer licensing portal, and administrative management platform for the Sari-Sari offline-first store management Android application.",
+        overview: "Sari-Sari Web Platform is an independent, full-stack web application built to market, distribute, and manage the Sari-Sari store management Android app. It combines a public product website with a protected customer portal for purchasing licenses through manual GCash payment verification, downloading authorized APK releases, tracking license status, and submitting feedback or customization inquiries. It also includes a dedicated administrator dashboard for verifying payments, issuing licenses, managing APK releases, publishing announcements, and editing website content and media through Supabase.",
+        features: [
+          "Public Product Website & Content Management: Presents the Sari-Sari application through product information, features, pricing, downloads, help documentation, updates, feedback, and contact pages with database-managed content.",
+          "Customer Account Portal: Provides authenticated customers with purchase history, checkout management, license status, authorized downloads, feedback tracking, notifications, and profile settings.",
+          "GCash Payment Verification & License Issuance: Allows customers to submit GCash transaction references and payment receipts while administrators verify payments and issue licenses through a dedicated management workflow.",
+          "Secure APK Release & Download Management: Supports private APK uploads with SHA-256 checksum validation and Google Drive download links, with access restricted to authorized customers and download logging.",
+          "Administrator Management Dashboard: Provides centralized administration for customers, purchases, payments, licenses, APK releases, feedback, announcements, website content, inquiries, media, settings, and audit logs.",
+          "Notification System: Provides database-backed customer and administrator notifications for purchases, payments, licenses, releases, and announcements.",
+          "Help Center & Customer Feedback: Includes searchable help documentation, bug reports, feature suggestions, business customization inquiries, and contact form integration."
+        ],
+        technologies: [
+          "TypeScript",
+          "Next.js 16",
+          "React 19",
+          "Tailwind CSS v4",
+          "Supabase",
+          "SQL"
         ],
         links: []
       }
@@ -306,7 +379,10 @@ function escapeHTML(value) {
 
 function createImageMarkup(project, large = false) {
   if (project.image) {
-    return `<img src="${escapeHTML(project.image)}" alt="${escapeHTML(project.title)} preview" class="${large ? "modal-project-img" : "project-img"}" />`;
+    const imgSrc = escapeHTML(project.image);
+    const title = escapeHTML(project.title);
+    const imgClass = large ? "modal-project-img" : "project-img";
+    return `<button type="button" class="project-image-trigger" data-expand-image="${imgSrc}" data-image-title="${title}" aria-label="Expand ${title} preview"><img src="${imgSrc}" alt="${title} preview" class="${imgClass}" /></button>`;
   }
 
   return `<div class="${large ? "modal-image-placeholder" : "project-image-placeholder"}">Placeholder Image</div>`;
@@ -335,7 +411,10 @@ function renderProjectCards() {
               </div>
               <h3 class="project-title">${escapeHTML(project.title)}</h3>
               <p class="project-description">${escapeHTML(project.description)}</p>
-              <button class="btn btn-color-2 project-btn" type="button" data-project-id="${escapeHTML(project.id)}">View Details</button>
+              <div class="project-card-actions">
+                <button class="btn btn-color-2 project-btn" type="button" data-project-id="${escapeHTML(project.id)}">View Details</button>
+                ${project.links && project.links.length ? `<a class="btn btn-color-1 project-btn" href="${escapeHTML(project.links[0].url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(project.links[0].label)}</a>` : ""}
+              </div>
             </div>
           </article>
         `).join("")}
@@ -401,7 +480,43 @@ function closeProjectModal() {
   if (!modal) return;
   modal.classList.remove("open");
   modal.setAttribute("aria-hidden", "true");
-  document.body.classList.remove("modal-open");
+  const imageModal = document.querySelector("#image-modal");
+  if (!imageModal || !imageModal.classList.contains("open")) {
+    document.body.classList.remove("modal-open");
+  }
+}
+
+function openImageModal(src, title) {
+  const modal = document.querySelector("#image-modal");
+  const img = document.querySelector("#image-modal-img");
+  const caption = document.querySelector("#image-modal-caption");
+  if (!modal || !img || !caption || !src) return;
+
+  img.src = src;
+  img.alt = title ? `${title} expanded preview` : "Expanded project preview";
+  caption.textContent = title || "";
+
+  modal.classList.add("open");
+  modal.setAttribute("aria-hidden", "false");
+  document.body.classList.add("modal-open");
+}
+
+function closeImageModal() {
+  const modal = document.querySelector("#image-modal");
+  const img = document.querySelector("#image-modal-img");
+  if (!modal) return;
+
+  modal.classList.remove("open");
+  modal.setAttribute("aria-hidden", "true");
+  if (img) {
+    img.src = "";
+    img.alt = "";
+  }
+
+  const projectModal = document.querySelector("#project-modal");
+  if (!projectModal || !projectModal.classList.contains("open")) {
+    document.body.classList.remove("modal-open");
+  }
 }
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -412,6 +527,17 @@ document.addEventListener("DOMContentLoaded", () => {
   initRevealAnimations();
 
   document.addEventListener("click", (event) => {
+    const expandTrigger = event.target.closest("[data-expand-image]");
+    if (expandTrigger) {
+      openImageModal(expandTrigger.dataset.expandImage, expandTrigger.dataset.imageTitle);
+      return;
+    }
+
+    if (event.target.closest("[data-close-image-modal]")) {
+      closeImageModal();
+      return;
+    }
+
     const projectButton = event.target.closest("[data-project-id]");
     if (projectButton) {
       openProjectModal(projectButton.dataset.projectId);
@@ -424,8 +550,12 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") {
-      closeProjectModal();
+    if (event.key !== "Escape") return;
+    const imageModal = document.querySelector("#image-modal");
+    if (imageModal && imageModal.classList.contains("open")) {
+      closeImageModal();
+      return;
     }
+    closeProjectModal();
   });
 });

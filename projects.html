@@ -61,6 +61,15 @@
       </div>
     </div>
 
+    <div class="image-modal" id="image-modal" aria-hidden="true">
+      <div class="image-modal__overlay" data-close-image-modal></div>
+      <div class="image-modal__content" role="dialog" aria-modal="true" aria-labelledby="image-modal-caption">
+        <button class="image-modal__close" type="button" aria-label="Close expanded image" data-close-image-modal>&times;</button>
+        <img class="image-modal__img" id="image-modal-img" src="" alt="" />
+        <p class="image-modal__caption" id="image-modal-caption"></p>
+      </div>
+    </div>
+
     <script src="typed.js"></script>
     <script src="script2.js"></script>
   </body>

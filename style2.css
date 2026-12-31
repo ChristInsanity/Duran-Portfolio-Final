@@ -746,9 +746,17 @@ body[data-page="home"] .site-nav.nav-scrolled {
   margin: 0.65rem 0 1.2rem;
 }
 
+.project-card-actions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: auto;
+}
+
 .project-btn {
   align-self: flex-start;
-  margin-top: auto;
+  margin-top: 0;
 }
 
 .project-image-placeholder,
@@ -896,10 +904,109 @@ body[data-page="home"] .site-nav.nav-scrolled {
   padding-top: 1.35rem;
 }
 
+.project-image-trigger {
+  background: transparent;
+  border: 0;
+  cursor: zoom-in;
+  display: block;
+  height: 100%;
+  padding: 0;
+  width: 100%;
+}
+
+.project-image-trigger:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.project-image-trigger .project-img,
+.project-image-trigger .modal-project-img {
+  transition: transform 250ms ease;
+}
+
+.project-image-trigger:hover .project-img,
+.project-image-trigger:hover .modal-project-img {
+  transform: scale(1.03);
+}
+
 .modal-tech-tags {
   display: flex;
   flex-wrap: wrap;
   gap: 0.65rem;
+}
+
+/* IMAGE PREVIEW MODAL */
+
+.image-modal {
+  display: none;
+  inset: 0;
+  position: fixed;
+  z-index: 1100;
+}
+
+.image-modal.open {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  padding: 1.25rem;
+}
+
+.image-modal__overlay {
+  backdrop-filter: blur(4px);
+  background: rgba(14, 14, 22, 0.82);
+  inset: 0;
+  position: absolute;
+}
+
+.image-modal__content {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  max-height: 92vh;
+  max-width: min(92vw, 1200px);
+  position: relative;
+  z-index: 1;
+}
+
+.image-modal__img {
+  background: var(--surface);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 1rem;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+  max-height: calc(92vh - 4rem);
+  max-width: 100%;
+  object-fit: contain;
+  width: auto;
+}
+
+.image-modal__caption {
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.image-modal__close {
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  color: var(--text);
+  cursor: pointer;
+  display: flex;
+  font-size: 1.35rem;
+  height: 2.5rem;
+  justify-content: center;
+  position: fixed;
+  right: 1.25rem;
+  top: 1.25rem;
+  width: 2.5rem;
+  z-index: 2;
+}
+
+.image-modal__close:hover {
+  background: var(--surface-soft);
 }
 
 /* CONTACT */
